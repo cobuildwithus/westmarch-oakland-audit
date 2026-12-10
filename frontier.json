@@ -1,0 +1,12 @@
+{
+  "slug": "oakland-audit",
+  "nodeId": "oakland-audit",
+  "title": "Oakland spending audit",
+  "shortLabel": "Oakland audit",
+  "question": "Where does Oakland's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-oakland-audit",
+  "benchmarkToolsSha": null
+}
